@@ -3,12 +3,10 @@
 全然わからないので間違ってたら修正ください
 
 基本的な機能
-`code:gitbash`
- `git init ///curent directryをgitでバージョン管理を始める`
-
- `git remote add origin ~    //リモートリポジトリを登録`
-
- `git checkout -d ~    //ブランチを作成して作成したブランチに移動する     `
+`code:gitbash
+ git init ///curent directryをgitでバージョン管理を始める
+ git remote add origin ~    //リモートリポジトリを登録
+ git checkout -d ~    //ブランチを作成して作成したブランチに移動する     `
 
  `git add .		//現在のブランチのファイルの変更を記録`
 
