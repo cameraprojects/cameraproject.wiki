@@ -4,7 +4,6 @@
 
 基本的な機能
 `code:gitbash`
-
  `git init ///curent directryをgitでバージョン管理を始める`
 
  `git remote add origin ~    //リモートリポジトリを登録`
